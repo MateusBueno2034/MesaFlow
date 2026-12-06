@@ -77,4 +77,4 @@ npm exec -- supabase test db --local
 
 ## Licenciamento
 
-O licenciamento do código próprio está pendente de confirmação de titularidade. As dependências registradas no lockfile usam MIT, ISC, Apache-2.0, MPL-2.0, 0BSD e BSD-3-Clause. Consulte os avisos distribuídos nos respectivos pacotes ao redistribuí-los. Os ícones [Lucide](https://lucide.dev/license/) usam ISC e incluem ícones derivados do Feather sob MIT. As fontes [Geist e Geist Mono](https://github.com/vercel/geist-font/blob/main/LICENSE.txt), carregadas pelo Google Fonts, usam SIL Open Font License 1.1.
+O código próprio do MesaFlow é licenciado sob a [licença MIT](LICENSE). As dependências registradas no lockfile usam MIT, ISC, Apache-2.0, MPL-2.0, 0BSD e BSD-3-Clause. Consulte os avisos distribuídos nos respectivos pacotes ao redistribuí-los. Os ícones [Lucide](https://lucide.dev/license/) usam ISC e incluem ícones derivados do Feather sob MIT. As fontes [Geist e Geist Mono](https://github.com/vercel/geist-font/blob/main/LICENSE.txt), carregadas pelo Google Fonts, usam SIL Open Font License 1.1.
